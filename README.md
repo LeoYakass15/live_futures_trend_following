@@ -147,14 +147,7 @@ raise the Sharpe much, because the new markets are close cousins of the old ones
 Nikkei move with the S&P, the Gilt with the Bund). It does cut the worst drawdown from
 -28% to -19%. The live book stays on the 8 original markets: its rules were frozen first.
 
-## 8. Limits
-
-- **8 markets.** Real CTAs trade 50 to 100. Section 7 shows that 14 markets mostly cut the drawdown; real diversification needs other asset classes (grains, metals, short rates).
-- **Monthly data.** Real CTAs use daily prices and react faster, for example in March 2020.
-- **Roll calendar.** I assume the 1st contract rolls on the exchange calendar (quarterly; monthly for oil; every two months for gold). A wrong month costs at most one month of carry.
-- **Leverage.** The book holds 2.35x its capital in notional on average, mostly in bonds, which have low volatility. Futures make this normal: only the margin is posted.
-
-## 9. Live track record
+## 8. Live track record
 
 The rules are frozen in [RULES.md](RULES.md) and published before the first trade. Every
 Friday I take the Bloomberg prices. Over the weekend I compute the P&L of the week. Before
