@@ -6,7 +6,32 @@ went down. Positions change once a month, after the last Friday. The newest entr
 
 | Week ending | Week | Since launch | NAV (USD) | Comment |
 |---|---|---|---|---|
-| | | | | |
+| 4 Dec 2026 | +0.98% | +0.98% | 1,009,831 | First week. Strong dollar and rising US yields pay; the gold rebound costs. |
+
+---
+
+## Week 1, ending Friday 4 December 2026
+
+**Market in two lines**: the dollar strengthens (EUR/USD -1.0%, yen -0.8%) and US yields
+rise again (US 10Y future -0.6%). Gold rebounds +3.2% after its November fall, and the
+Euro Stoxx gains 1.9%.
+
+| Market | Position | Weight | Price change | P&L (USD) |
+|---|---|---|---|---|
+| S&P 500 | Long | +0.27 | -0.04% | -120 |
+| Euro Stoxx 50 | Long | +0.27 | +1.89% | +5,032 |
+| US 10Y Treasury | Short | -0.71 | -0.60% | +4,283 |
+| German Bund | Short | -0.70 | +0.29% | -2,059 |
+| EUR/USD | Short | -0.46 | -1.00% | +4,618 |
+| JPY/USD | Short | -0.42 | -0.78% | +3,243 |
+| WTI crude oil | Long | +0.07 | +0.08% | +56 |
+| Gold | Short | -0.15 | +3.21% | -4,862 |
+
+**Week: +0.98% (+9,831 USD), after 0.036% of entry costs. NAV 1,009,831 USD.**
+
+**What worked, what did not**: the "strong dollar, rising US rates" trend pays on four
+positions at once. The gold short loses the most: a trend that turned negative only recently
+is the easiest to reverse. No change to positions until the last Friday of December.
 
 ---
 
